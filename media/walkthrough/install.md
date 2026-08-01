@@ -1,6 +1,6 @@
 # Install Semgrep
 
-SecureCycle runs Semgrep locally on your machine — no cloud, no account required.
+VibeSec runs Semgrep locally on your machine — no cloud, no account required.
 
 ## Install
 
@@ -26,7 +26,7 @@ You should see something like `1.x.x`. If the command isn't found, make sure Pyt
 
 If Semgrep is installed somewhere non-standard, set its path in VS Code settings:
 
-**Settings → SecureCycle → Semgrep Path**
+**Settings → VibeSec → Semgrep Path**
 
 or open `settings.json` and add:
 ```json
